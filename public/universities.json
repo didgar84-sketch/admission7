@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "University of Toronto",
+    "persian_name": "دانشگاه تورنتو",
+    "country": "کانادا",
+    "city": "Toronto",
+    "level": "PhD",
+    "fields": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "deadline": "2026-01-15",
+    "tuition": 45000,
+    "scholarship_available": true,
+    "description": "برنامه‌های تحقیقاتی قوی و فرصت‌های RA/TA زیاد.",
+    "apply_link": "https://future.utoronto.ca"
+  }
+]

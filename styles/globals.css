@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--gradient-start:#3b82f6;--gradient-end:#7c3aed}
+body{background:linear-gradient(135deg,var(--gradient-start),var(--gradient-end));font-family:Vazirmatn,system-ui;color:#0f172a}
+:root{direction:rtl}.card{background:white;border-radius:12px;padding:1rem;box-shadow:0 6px 24px rgba(15,23,42,0.08)}
